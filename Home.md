@@ -7,3 +7,4 @@
 5. [**Commercial Zone Functionality**](commercial-zone-functionality)
 6. [**Pollution Functionality**](pollution-functionality)
 7. [**Region Analysis**](region-analysis)
+8. [**Earthquake Simulation**](earthquake-simulation)
